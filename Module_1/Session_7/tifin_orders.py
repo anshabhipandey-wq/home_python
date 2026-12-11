@@ -1,5 +1,4 @@
-# task 1:
-
+# Ques 1:
 # tiffin_orders.py
 
 # total_tiffins = 0
@@ -17,9 +16,7 @@
 # print("Total Tiffins:", total_tiffins)
 
 
-# task 2:
-
-
+# ques 2:
 # tiffin_orders.py
 
 # total_tiffins = 0
@@ -57,7 +54,7 @@
 # print("Total Bill:", total_bill)
 
 
-# task 3:
+# ques 3:
 
 
 # Kitchen capacity
@@ -81,9 +78,7 @@
 # print("Total Tiffins:", total_tiffins)
 
 
-# task 4:
-
-
+# ques 4:
 # tiffin_orders.py
 
 # total_tiffins = 0

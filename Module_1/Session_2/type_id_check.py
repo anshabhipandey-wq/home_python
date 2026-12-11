@@ -1,3 +1,6 @@
+#Ques-4:
+#type_id_check.py
+
 fee = 1500
 rate = 5.5
 gym_name = "BigBoss Fitness Gym"

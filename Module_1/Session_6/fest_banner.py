@@ -1,4 +1,4 @@
-# task 4:
+# ques 4:
 # fest_banner.py
 
 rows = int(input("Enter number of rows (1 to 8): "))

@@ -1,3 +1,72 @@
+# Ques-1
+#kirana_bill.py
+
+# customer_name = input("Enter Customer Name: ")
+# item_name = input("Enter Item Name: ")
+# item_price = float(input("Enter Item Price: "))
+# item_quantity = int(input("Enter Item Quantity: "))
+
+# print("Customer:", customer_name)
+# print("Item:", item_name)
+# print("Quantity:", item_quantity)
+# print("Price:", item_price)
+
+
+# Ques-2:
+#kirana_bill.py
+
+# customer_name = input("Enter Customer Name: ")
+# item_name = input("Enter Item Name: ")
+# item_price = float(input("Enter Item Price: "))
+# item_quantity = int(input("Enter Item Quantity: "))
+
+# amount = item_quantity * item_price
+# gst = (amount * 5)/100
+# total_amount = amount + gst
+
+# print("--------------------------------------")
+# print("        Shubham Kirana Store        ")
+# print("        Kirana Bill       ")
+# print("--------------------------------------")
+# print("Customer Name:", customer_name)
+# print("Item Name:", item_name)
+# print("Item Qty:", str(item_quantity))
+# print("Item Price:", str(item_price))
+# print("GST Amount:", str(gst))
+# print("Item Total Amount:", str(total_amount))
+# print("--------------------------------------")
+
+
+# Ques-3:
+# kirana_bill.py
+
+# customer_name = input("Enter Customer Name: ")
+# item_name = input("Enter Item Name: ")
+# item_price = float(input("Enter Item Price: "))
+# item_quantity = int(input("Enter Item Quantity: "))
+
+# amount = item_quantity * item_price
+# gst = (amount * 5)/100
+# total_amount = amount + gst
+
+# print("--------------------------------------")
+# print("\t        Shubham Kirana Store        ")
+# print("\t        Kirana Bill       ")
+# print("--------------------------------------")
+# print("Customer Name:\t", customer_name)
+# print("Item Name:\t", item_name)
+# print("Item Qty:\t", str(item_quantity))
+# print("\n")
+# print("Item Price:\t\t", str(item_price))
+# print("Item Total Amount:\t", str(amount))
+# print("GST Amount:\t\t", str(gst))
+# print("Final Total Amount:\t", + total_amount)
+# print("--------------------------------------")
+
+
+#ques-4
+#kirana_bill.py
+
 customer_name = input("Enter Customer Name: ")
 item_name = input("Enter Item Name: ")
 item_price = float(input("Enter Item Price: "))
@@ -6,7 +75,7 @@ item_quantity = int(input("Enter Item Quantity: "))
 total_amount = (item_price) * item_quantity
 # print("Total Amount:", total_amount)
 
-#amount with GST
+# #amount with GST
 amount_gst = (total_amount * 5)/100
 # print("Amount with GST:", amount_gst)
 finally_total = total_amount + amount_gst

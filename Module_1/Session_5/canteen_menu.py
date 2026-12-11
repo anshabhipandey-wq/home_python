@@ -42,8 +42,6 @@
 
 
 # Q - 4:
-
-
 # Canteen board name
 
 # board_name = "Green Valley College Canteen"

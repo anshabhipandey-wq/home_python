@@ -1,4 +1,4 @@
-# task 3
+# ques 3
 
 # fix_infinite.py
 

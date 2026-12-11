@@ -1,3 +1,6 @@
+#Ques-3:
+#fix_name.py
+
 # member name = "Kiran"
 # 2nd_fee = 1500
 # class = "Gold"

@@ -1,4 +1,4 @@
-# task 1:
+# ques 1:
 
 # fest_gate.py
 
@@ -14,7 +14,7 @@
 # print("Total visitors:", count)
 
 
-# task 2:
+# ques 2:
 
 
 # Volunteer code check
